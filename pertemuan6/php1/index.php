@@ -8,15 +8,20 @@
 </head>
 
 <body>
+    <h1>soal no 1</h1>
+    <br>
     <?php
     // soal no 1
     for ($i = 0; $i <= 10; $i++) {
-        echo " " . $i;
+        if($i % 2 == 0 ){
+            echo " " . $i;
+        }
     }
     // soal no 2 
 
     ?>
     <br>
+    <h1>soal no 2</h1>
     <table border="1" cellpadding="10" cellspacing="0">
         <?php
         echo "<td style='background-color: white;'><b>bilangan</b></td>";
